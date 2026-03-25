@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Primary SEO -->
+<title>Wellbeing with Ria | Counselling, Indian Head Massage & Facial Massage</title>
+<meta name="description" content="Wellbeing with Ria offers compassionate counselling, Indian head massage and facial massage treatments to promote healing, relaxation and balance. Book your session today.">
+<meta name="keywords" content="counselling, Indian head massage, facial massage, wellbeing, healing, relaxation, therapy, holistic treatment, mental health, massage therapy, Ria">
+<meta name="author" content="Wellbeing with Ria">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.wellbeingwithria.co.uk/">
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.wellbeingwithria.co.uk/">
+<meta property="og:title" content="Wellbeing with Ria | Counselling & Therapeutic Massage">
+<meta property="og:description" content="A gentle space for healing and relaxation. Offering counselling, Indian head massage and facial massage to restore balance and calm.">
+<meta property="og:image" content="https://www.wellbeingwithria.co.uk/og-image.jpg">
+<meta property="og:site_name" content="Wellbeing with Ria">
+<meta property="og:locale" content="en_GB">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wellbeing with Ria | Counselling & Therapeutic Massage">
+<meta name="twitter:description" content="A gentle space for healing and relaxation. Offering counselling, Indian head massage and facial massage to restore balance and calm.">
+<meta name="twitter:image" content="https://www.wellbeingwithria.co.uk/og-image.jpg">
+
+<!-- Structured Data: Local Business -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Wellbeing with Ria",
+  "description": "Compassionate counselling, Indian head massage and facial massage treatments to promote healing, relaxation and balance.",
+  "url": "https://www.wellbeingwithria.co.uk",
+  "email": "kyranjwhite@gmail.com",
+  "priceRange": "££",
+  "openingHours": "Mo-Sa 09:00-19:00",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Wellbeing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Counselling",
+          "description": "A confidential, compassionate space to talk through whatever is weighing on your mind."
+        },
+        "price": "50",
+        "priceCurrency": "GBP"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Indian Head Massage",
+          "description": "A deeply relaxing treatment rooted in ancient Ayurvedic tradition working on the scalp, neck and shoulders."
+        },
+        "price": "40",
+        "priceCurrency": "GBP"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Facial Massage",
+          "description": "A soothing, skin-nourishing facial massage that melts away tension and promotes circulation."
+        },
+        "price": "35",
+        "priceCurrency": "GBP"
+      }
+    ]
+  }
+}
+</script>
+
+<!-- Structured Data: Person (Practitioner) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ria",
+  "jobTitle": "Wellbeing Practitioner",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Wellbeing with Ria"
+  },
+  "knowsAbout": ["Counselling", "Indian Head Massage", "Facial Massage", "Holistic Therapy", "Mental Health Support"]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --rose-50: #f7f5f6;
+    --rose-100: #eddee4;
+    --rose-200: #e0c4cf;
+    --rose-300: #d4a8b8;
+    --rose-400: #c08fa2;
+    --rose-500: #a87088;
+    --rose-600: #8a5470;
+    --blush: #f4f1f3;
+    --petal: #ede6ea;
+    --cream: #f8f5f6;
+    --warm-white: #faf8f9;
+    --text-dark: #2e2530;
+    --text-mid: #756070;
+    --text-light: #b09aaa;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    background: var(--warm-white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 6vw;
+    background: rgba(253, 247, 244, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--petal);
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--rose-600);
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+  .nav-logo svg {
+    flex-shrink: 0;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--rose-500); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding: 7rem 6vw 4rem;
+    background: var(--blush);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+  }
+  .petal {
+    transform-origin: center center;
+    animation: floatPetal linear infinite;
+    opacity: 0;
+  }
+  @keyframes floatPetal {
+    0%   { transform: translateY(110vh) rotate(0deg);   opacity: 0; }
+    5%   { opacity: 1; }
+    90%  { opacity: 0.7; }
+    100% { transform: translateY(-18vh) rotate(360deg); opacity: 0; }
+  }
+  .hero-inner { position: relative; z-index: 1; max-width: 700px; }
+  .hero-tag {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rose-500);
+    margin-bottom: 1.5rem;
+    display: block;
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose-500);
+  }
+  .hero p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-mid);
+    max-width: 480px;
+    margin: 0 auto 2.5rem;
+  }
+  .btn-primary {
+    display: inline-block;
+    padding: 0.9rem 2.8rem;
+    background: var(--rose-500);
+    color: #fff;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 60px;
+    transition: background 0.25s, transform 0.2s;
+  }
+  .btn-primary:hover { background: var(--rose-600); transform: translateY(-2px); }
+  .btn-ghost {
+    display: inline-block;
+    padding: 0.9rem 2.8rem;
+    border: 1px solid var(--rose-400);
+    color: var(--rose-500);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 60px;
+    margin-left: 1rem;
+    transition: background 0.25s, transform 0.2s;
+  }
+  .btn-ghost:hover { background: var(--rose-50); transform: translateY(-2px); }
+
+  /* SECTION SHARED */
+  section { padding: 7rem 6vw; }
+  .section-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--rose-400);
+    margin-bottom: 0.9rem;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    color: var(--text-dark);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+  .section-title em { font-style: italic; color: var(--rose-500); }
+
+  /* ABOUT */
+  .about {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6vw;
+    align-items: center;
+  }
+  .about-visual {
+    position: relative;
+    height: 480px;
+  }
+  .about-blob {
+    position: absolute;
+    inset: 0;
+    background: var(--petal);
+    border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  }
+  .about-initials {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 8rem;
+    font-weight: 300;
+    color: var(--rose-300);
+    font-style: italic;
+  }
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.85;
+    color: var(--text-mid);
+    margin-bottom: 1rem;
+  }
+  .about-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 2rem;
+  }
+  .badge {
+    padding: 0.45rem 1.1rem;
+    background: var(--rose-100);
+    color: var(--rose-600);
+    border-radius: 40px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+  }
+
+  /* SERVICES */
+  .services { background: var(--warm-white); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3.5rem;
+  }
+  .service-card {
+    background: var(--blush);
+    border: 1px solid var(--rose-100);
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(200, 80, 100, 0.1);
+  }
+  .service-icon {
+    width: 52px; height: 52px;
+    background: var(--rose-100);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem;
+    color: var(--rose-500);
+    font-size: 1.4rem;
+  }
+  .service-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.55rem;
+    font-weight: 400;
+    color: var(--text-dark);
+    margin-bottom: 0.75rem;
+  }
+  .service-card p {
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--text-mid);
+    margin-bottom: 1.5rem;
+  }
+  .price-tag {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--rose-500);
+  }
+  .price-tag span {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--text-light);
+    margin-left: 0.3rem;
+  }
+
+  /* CONTACT / BOOKING */
+  .booking {
+    background: var(--blush);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6vw;
+    align-items: start;
+  }
+  .booking-info p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-mid);
+    margin-bottom: 2rem;
+  }
+  .contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 1.1rem;
+    font-size: 0.92rem;
+    color: var(--text-mid);
+  }
+  .contact-icon {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--rose-100);
+    color: var(--rose-500);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 0.9rem;
+  }
+
+  .booking-form {
+    background: #fff;
+    border: 1px solid var(--rose-100);
+    border-radius: 20px;
+    padding: 2.5rem;
+  }
+  .form-group { margin-bottom: 1.4rem; }
+  .form-group label {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+    margin-bottom: 0.5rem;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1.1rem;
+    border: 1px solid var(--petal);
+    border-radius: 10px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 300;
+    color: var(--text-dark);
+    background: var(--warm-white);
+    outline: none;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--rose-300);
+  }
+  .form-group textarea { min-height: 110px; resize: vertical; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-submit {
+    width: 100%;
+    padding: 1rem;
+    background: var(--rose-500);
+    color: #fff;
+    border: none;
+    border-radius: 60px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.25s;
+    margin-top: 0.5rem;
+  }
+  .form-submit:hover { background: var(--rose-600); }
+
+  /* FOOTER */
+  footer {
+    background: var(--text-dark);
+    color: var(--rose-200);
+    padding: 3.5rem 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--rose-200);
+  }
+  footer p {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    font-weight: 300;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .about, .booking {
+      grid-template-columns: 1fr;
+    }
+    .about-visual { height: 280px; }
+    .about-initials { font-size: 5rem; }
+    .nav-links { display: none; }
+    .btn-ghost { margin-left: 0; margin-top: 0.75rem; display: block; text-align: center; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-inner { max-width: 100%; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-inner > * {
+    animation: fadeUp 0.8s ease both;
+  }
+  .hero-inner > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero-inner > *:nth-child(2) { animation-delay: 0.25s; }
+  .hero-inner > *:nth-child(3) { animation-delay: 0.4s; }
+  .hero-inner > *:nth-child(4) { animation-delay: 0.55s; }
+
+  /* SCROLL REVEAL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(48px);
+    transition: opacity 0.75s ease, transform 0.75s ease;
+  }
+  .reveal.reveal-left {
+    transform: translateX(-48px);
+  }
+  .reveal.reveal-right {
+    transform: translateX(48px);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.22s; }
+  .reveal-delay-3 { transition-delay: 0.36s; }
+  .reveal-delay-4 { transition-delay: 0.5s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="nav-logo">
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18 28 C18 28 13 22 13 16 C13 11.5 15.5 8 18 6 C20.5 8 23 11.5 23 16 C23 22 18 28 18 28Z" fill="#c08fa2" opacity="0.9"/>
+      <path d="M18 28 C18 28 10 24 9 18 C8.2 13.5 10 9.5 13 8 C14.5 11 14.5 15.5 15 19 C15.5 22.5 18 28 18 28Z" fill="#d4a8b8" opacity="0.85"/>
+      <path d="M18 28 C18 28 26 24 27 18 C27.8 13.5 26 9.5 23 8 C21.5 11 21.5 15.5 21 19 C20.5 22.5 18 28 18 28Z" fill="#d4a8b8" opacity="0.85"/>
+      <path d="M18 28 C18 28 8 26 5.5 19.5 C3.5 14.5 5.5 9 9 8 C9.5 12 11 16 12.5 19.5 C14 22.5 18 28 18 28Z" fill="#e0c4cf" opacity="0.75"/>
+      <path d="M18 28 C18 28 28 26 30.5 19.5 C32.5 14.5 30.5 9 27 8 C26.5 12 25 16 23.5 19.5 C22 22.5 18 28 18 28Z" fill="#e0c4cf" opacity="0.75"/>
+      <path d="M18 28 L18 33" stroke="#c08fa2" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+      <path d="M12 32 Q18 30 24 32" stroke="#c08fa2" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.35"/>
+      <circle cx="18" cy="17" r="2" fill="#a87088" opacity="0.7"/>
+    </svg>
+    Wellbeing with Ria
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#booking">Book</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home" role="banner" aria-label="Welcome to Wellbeing with Ria">
+
+  <!-- Floating botanical background -->
+  <svg class="hero-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Rose petal shape -->
+      <path id="petal-a" d="M0,-14 C6,-10 10,0 0,14 C-10,0 -6,-10 0,-14Z"/>
+      <!-- Rounder petal -->
+      <path id="petal-b" d="M0,-12 C8,-6 8,6 0,12 C-8,6 -8,-6 0,-12Z"/>
+      <!-- Small leaf -->
+      <path id="leaf" d="M0,-16 C5,-8 5,8 0,16 C-5,8 -5,-8 0,-16Z"/>
+      <!-- Tiny dot -->
+      <circle id="dot" r="3"/>
+    </defs>
+
+    <!-- Row of petals — varied positions, sizes, speeds, colours -->
+    <!-- Deep pink petals -->
+    <use href="#petal-a" class="petal" x="80"  y="900" fill="#d4a8b8" transform="scale(2.2)"   style="animation-duration:18s; animation-delay:0s"/>
+    <use href="#petal-b" class="petal" x="210" y="900" fill="#c08fa2" transform="scale(1.6)"   style="animation-duration:22s; animation-delay:3s"/>
+    <use href="#petal-a" class="petal" x="370" y="900" fill="#e0c4cf" transform="scale(2.8)"   style="animation-duration:26s; animation-delay:1s"/>
+    <use href="#petal-b" class="petal" x="520" y="900" fill="#d4a8b8" transform="scale(1.4)"   style="animation-duration:20s; animation-delay:6s"/>
+    <use href="#petal-a" class="petal" x="680" y="900" fill="#c08fa2" transform="scale(2.0)"   style="animation-duration:24s; animation-delay:2s"/>
+    <use href="#petal-b" class="petal" x="830" y="900" fill="#eddee4" transform="scale(3.0)"   style="animation-duration:28s; animation-delay:5s"/>
+    <use href="#petal-a" class="petal" x="990" y="900" fill="#d4a8b8" transform="scale(1.8)"   style="animation-duration:19s; animation-delay:8s"/>
+    <use href="#petal-b" class="petal" x="1120" y="900" fill="#c08fa2" transform="scale(2.4)"  style="animation-duration:23s; animation-delay:1.5s"/>
+    <use href="#petal-a" class="petal" x="1300" y="900" fill="#e0c4cf" transform="scale(1.5)"  style="animation-duration:21s; animation-delay:4s"/>
+
+    <!-- Leaves -->
+    <use href="#leaf" class="petal" x="140"  y="900" fill="#c8b8be" transform="scale(1.8) rotate(20)"  style="animation-duration:30s; animation-delay:7s; opacity:0"/>
+    <use href="#leaf" class="petal" x="450"  y="900" fill="#b8a8b0" transform="scale(2.2) rotate(-15)" style="animation-duration:27s; animation-delay:10s; opacity:0"/>
+    <use href="#leaf" class="petal" x="760"  y="900" fill="#c8b8be" transform="scale(1.5) rotate(35)"  style="animation-duration:32s; animation-delay:2s; opacity:0"/>
+    <use href="#leaf" class="petal" x="1050" y="900" fill="#b8a8b0" transform="scale(2.0) rotate(-25)" style="animation-duration:25s; animation-delay:9s; opacity:0"/>
+    <use href="#leaf" class="petal" x="1380" y="900" fill="#c8b8be" transform="scale(1.7) rotate(10)"  style="animation-duration:29s; animation-delay:3.5s; opacity:0"/>
+
+    <!-- Small dots / buds -->
+    <use href="#dot" class="petal" x="300"  y="900" fill="#a87088" style="animation-duration:16s; animation-delay:0.5s; opacity:0"/>
+    <use href="#dot" class="petal" x="600"  y="900" fill="#c08fa2" style="animation-duration:18s; animation-delay:4.5s; opacity:0"/>
+    <use href="#dot" class="petal" x="900"  y="900" fill="#a87088" style="animation-duration:15s; animation-delay:7.5s; opacity:0"/>
+    <use href="#dot" class="petal" x="1200" y="900" fill="#c08fa2" style="animation-duration:17s; animation-delay:11s; opacity:0"/>
+
+    <!-- Extra staggered layer for depth -->
+    <use href="#petal-b" class="petal" x="30"   y="900" fill="#eddee4" transform="scale(1.3)"  style="animation-duration:34s; animation-delay:13s"/>
+    <use href="#petal-a" class="petal" x="280"  y="900" fill="#d4a8b8" transform="scale(2.6)"  style="animation-duration:31s; animation-delay:16s"/>
+    <use href="#petal-b" class="petal" x="650"  y="900" fill="#e0c4cf" transform="scale(1.9)"  style="animation-duration:36s; animation-delay:20s"/>
+    <use href="#petal-a" class="petal" x="1000" y="900" fill="#d4a8b8" transform="scale(2.3)"  style="animation-duration:29s; animation-delay:14s"/>
+    <use href="#petal-b" class="petal" x="1420" y="900" fill="#c08fa2" transform="scale(1.6)"  style="animation-duration:33s; animation-delay:18s"/>
+  </svg>
+
+  <div class="hero-inner">
+    <span class="hero-tag">Healing &amp; Relaxation</span>
+    <h1>Find your <em>calm</em>,<br>restore your soul</h1>
+    <p>A gentle space for healing and relaxation through personalised counselling and therapeutic massage treatments.</p>
+    <a href="#booking" class="btn-primary">Book a session</a>
+    <a href="#services" class="btn-ghost">Explore services</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about" role="region" aria-label="About Ria">
+  <div class="about-visual reveal reveal-left">
+    <div class="about-blob"></div>
+    <div class="about-initials">R</div>
+  </div>
+  <div class="about-text reveal reveal-right">
+    <p class="section-label">About Ria</p>
+    <h2 class="section-title">A compassionate <em>guide</em> to your wellbeing</h2>
+    <p>Hello, I'm Ria — a dedicated wellbeing practitioner with a passion for supporting you on your journey to healing and balance. I believe that true wellbeing comes from nurturing both the mind and the body.</p>
+    <p>With a warm, person-centred approach, I create a safe and non-judgemental space where you can explore your thoughts, ease physical tension, and reconnect with yourself. Whether you're seeking emotional support or simply a moment of deep relaxation, I'm here to help.</p>
+    <div class="about-badges">
+      <span class="badge">Qualified Counsellor</span>
+      <span class="badge">Indian Head Massage</span>
+      <span class="badge">Facial Massage</span>
+      <span class="badge">Person-Centred</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services" role="region" aria-label="Services and treatments">
+  <p class="section-label reveal">What I offer</p>
+  <h2 class="section-title reveal reveal-delay-1">Services &amp; <em>Treatments</em></h2>
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 0 0-16 0c0 4.5 4 8 8 12z"/><circle cx="12" cy="10" r="2"/></svg>
+      </div>
+      <h3>Counselling</h3>
+      <p>A confidential, compassionate space to talk through whatever is weighing on your mind. Together we explore your feelings and work towards greater clarity and emotional resilience.</p>
+      <div class="price-tag">£50 <span>/ 50 min session</span></div>
+    </div>
+
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+      </div>
+      <h3>Indian Head Massage</h3>
+      <p>A deeply relaxing treatment rooted in ancient Ayurvedic tradition. Working on the scalp, neck, shoulders and upper back to release tension, reduce stress and restore energy flow.</p>
+      <div class="price-tag">£40 <span>/ 45 min session</span></div>
+    </div>
+
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12s1 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+      </div>
+      <h3>Facial Massage</h3>
+      <p>A soothing, skin-nourishing facial massage that melts away tension held in the face and jaw. Promotes circulation, a natural glow, and a profound sense of calm and rejuvenation.</p>
+      <div class="price-tag">£35 <span>/ 40 min session</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking" role="region" aria-label="Book a session">
+  <div class="booking-info reveal reveal-left">
+    <p class="section-label">Get in touch</p>
+    <h2 class="section-title">Book your <em>session</em></h2>
+    <p>Ready to take a step towards feeling better? Reach out and I'll be in touch within 24 hours to confirm your appointment.</p>
+    <div class="contact-detail">
+      <div class="contact-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </div>
+      <span>Available upon booking confirmation</span>
+    </div>
+    <div class="contact-detail">
+      <div class="contact-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </div>
+      <span id="contact-email"></span>
+    </div>
+
+  </div>
+
+  <div class="booking-form reveal reveal-right">
+    <div class="form-row">
+      <div class="form-group">
+        <label>First name</label>
+        <input id="firstName" type="text" placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label>Last name</label>
+        <input id="lastName" type="text" placeholder="Surname">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Email address</label>
+      <input id="emailAddr" type="email" placeholder="you@example.com">
+    </div>
+    <div class="form-group">
+      <label>Phone number</label>
+      <input id="phone" type="tel" placeholder="+44 7700 000000">
+    </div>
+    <div class="form-group">
+      <label>Service</label>
+      <select id="service">
+        <option value="" disabled selected>Choose a treatment…</option>
+        <option>Counselling</option>
+        <option>Indian Head Massage</option>
+        <option>Facial Massage</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Message (optional)</label>
+      <textarea id="message" placeholder="Any questions or preferred dates…"></textarea>
+    </div>
+    <button class="form-submit" type="button">Send enquiry</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-logo">Wellbeing with Ria</div>
+  <p>Creating space for healing, one session at a time.</p>
+  <address style="font-style:normal; font-size:0.82rem; color:var(--text-light);">
+    <a href="mailto:kyranjwhite@gmail.com" style="color:var(--text-light); text-decoration:none;">kyranjwhite@gmail.com</a>
+  </address>
+  <p>&copy; 2026 Wellbeing with Ria. All rights reserved.</p>
+</footer>
+
+<script>
+  // Render email to prevent obfuscation
+  var u = 'kyranjwhite', d = 'gmail.com';
+  var el = document.getElementById('contact-email');
+  if (el) {
+    el.innerHTML = '<a href="mail' + 'to:' + u + '@' + d + '" style="color:inherit;text-decoration:none;">' + u + '@' + d + '</a>';
+  }
+
+  // Scroll reveal — trigger .visible when elements enter viewport
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(function(el) {
+    revealObserver.observe(el);
+  });
+
+  // Form submit — open Gmail compose
+  document.querySelector('.form-submit').addEventListener('click', function() {
+    var firstName = document.getElementById('firstName').value.trim();
+    var lastName  = document.getElementById('lastName').value.trim();
+    var email     = document.getElementById('emailAddr').value.trim();
+    var phone     = document.getElementById('phone').value.trim();
+    var service   = document.getElementById('service').value;
+    var message   = document.getElementById('message').value.trim();
+
+    if (!firstName || !email || !service) {
+      alert('Please fill in your first name, email address, and choose a service.');
+      return;
+    }
+
+    var subject = 'Booking Enquiry - ' + service;
+    var body =
+      'Name: ' + firstName + ' ' + lastName + '\n' +
+      'Email: ' + email + '\n' +
+      'Phone: ' + (phone || 'Not provided') + '\n' +
+      'Service: ' + service + '\n\n' +
+      'Message:\n' + (message || 'No additional message.');
+
+    var gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1'
+      + '&to=kyranjwhite@gmail.com'
+      + '&su=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(body);
+
+    window.open(gmailUrl, '_blank');
+
+    var btn = this;
+    var original = btn.textContent;
+    btn.textContent = 'Opening Gmail...';
+    btn.disabled = true;
+    setTimeout(function() {
+      btn.textContent = original;
+      btn.disabled = false;
+    }, 3000);
+  });
+</script>
+</body>
+</html>
